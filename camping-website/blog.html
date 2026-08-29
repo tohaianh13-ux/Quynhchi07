@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Camping Việt Nam</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="shop-body-page">
+
+  <!-- ==========================================================================
+       SITE BOXED WRAPPER (1220PX CENTRAL CANVAS)
+       ========================================================================== -->
+  <div class="site-boxed-wrapper">
+
+    <!-- ==========================================================================
+         TOP BAR (FLOATING OVER BANNER)
+         ========================================================================== -->
+    <div class="shop-top-bar">
+      <div class="container shop-top-bar-inner">
+        <div class="top-bar-socials">
+          <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+        <div class="top-bar-links">
+          <a href="about.html">GIỚI THIỆU</a>
+          <span>|</span>
+          <a href="contact.html">LIÊN HỆ</a>
+          <span>|</span>
+          <a href="contact.html">FAQS</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         FLOATING MAIN HEADER
+         ========================================================================== -->
+    <div class="shop-main-header-wrapper">
+      <div class="container">
+        <header class="shop-main-header">
+          <!-- Site Logo -->
+          <a href="index.html" class="site-logo">
+            <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-brand-wrap" style="display:none;">
+              <svg viewBox="0 0 24 24"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+              <span>CAMPING</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-menu">
+            <div class="nav-item">
+              <a href="index.html" class="nav-link">TRANG CHỦ</a>
+            </div>
+            <div class="nav-item">
+              <a href="shop.html" class="nav-link">SẢN PHẨM</a>
+            </div>
+            <div class="nav-item active">
+              <a href="blog.html" class="nav-link">BLOG <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:3px;"></i></a>
+              <div class="dropdown-menu">
+                <a href="blog.html" class="dropdown-item">Cẩm nang cắm trại</a>
+                <a href="blog.html" class="dropdown-item">Địa điểm dã ngoại đẹp</a>
+                <a href="blog.html" class="dropdown-item">Kinh nghiệm leo núi</a>
+                <a href="blog.html" class="dropdown-item">Review đồ dã ngoại</a>
+              </div>
+            </div>
+            <div class="nav-item">
+              <a href="about.html" class="nav-link">GIỚI THIỆU</a>
+            </div>
+            <div class="nav-item">
+              <a href="contact.html" class="nav-link">LIÊN HỆ</a>
+            </div>
+          </nav>
+
+          <!-- Header Actions -->
+          <div class="header-actions">
+            <a href="account.html" class="auth-link" >ĐĂNG NHẬP / ĐĂNG KÝ</a>
+            <button class="action-btn" onclick="openSearchModal()" title="Tìm kiếm" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <a href="cart.html" class="action-btn cart-btn" title="Giỏ hàng" aria-label="Giỏ hàng">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-badge">0</span>
+            </button>
+            <button class="mobile-toggle" onclick="openCartDrawer()" aria-label="Menu di động"><i class="fa-solid fa-bars"></i></button>
+          </div>
+        </header>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         BLOG HERO BANNER (MATCHING EXACTLY media_1787972596224.png)
+         ========================================================================== -->
+    <div class="blog-hero-banner" style="background-image: url('assets/camping-slider-bg-1.jpg');">
+      <div class="blog-hero-overlay"></div>
+      <div class="container blog-hero-inner">
+        <h1 class="blog-hero-title">Blog</h1>
+        <div class="blog-hero-breadcrumb">
+          <a href="index.html">Trang chủ</a> <span>/</span> <strong>Blog</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         BLOG 3-COLUMN GRID SECTION
+         ========================================================================== -->
+    <div class="blog-page-content-wrapper">
+      <div class="container">
+        
+        <div class="blog-catalog-grid-3col">
+          
+          <!-- Post 1 -->
+          <article class="blog-catalog-card">
+            <div class="blog-catalog-thumb-wrap">
+              <img src="assets/camping-blog-img-1.jpg" alt="Exploring Atlanta’s modern homes">
+              <div class="blog-catalog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-catalog-body">
+              <div class="blog-catalog-category">DECORATION</div>
+              <h2 class="blog-catalog-title"><a href="#">Exploring Atlanta’s modern homes</a></h2>
+              <div class="blog-catalog-meta">
+                <span>Đăng bởi <strong style="color:#333;">muatheme</strong></span>
+                <span><i class="fa-regular fa-comment"></i> 0</span>
+              </div>
+              <p class="blog-catalog-excerpt">
+                Vivamus varius sagittis ipsum! Nunc sit amet mi a quam euismod suspendisse potenti odio lacinia tellus quisque interdum...
+              </p>
+              <a href="#" class="blog-catalog-readmore">ĐỌC TIẾP</a>
+            </div>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="blog-catalog-card">
+            <div class="blog-catalog-thumb-wrap">
+              <img src="assets/camping-blog-img-2.jpg" alt="Green interior design inspiration">
+              <div class="blog-catalog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-catalog-body">
+              <div class="blog-catalog-category">INSPIRATION</div>
+              <h2 class="blog-catalog-title"><a href="#">Green interior design inspiration</a></h2>
+              <div class="blog-catalog-meta">
+                <span>Đăng bởi <strong style="color:#333;">muatheme</strong></span>
+                <span><i class="fa-regular fa-comment"></i> 0</span>
+              </div>
+              <p class="blog-catalog-excerpt">
+                Amet volutpat luctus odio velit rhoncus hendrerit blandit varius curabitur hac? Nisl cras a vestibulum...
+              </p>
+              <a href="#" class="blog-catalog-readmore">ĐỌC TIẾP</a>
+            </div>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="blog-catalog-card">
+            <div class="blog-catalog-thumb-wrap">
+              <img src="assets/camping-blog-img-3.jpg" alt="Collar brings back coffee brewing ritual">
+              <div class="blog-catalog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-catalog-body">
+              <div class="blog-catalog-category">FURNITURE</div>
+              <h2 class="blog-catalog-title"><a href="#">Collar brings back coffee brewing ritual</a></h2>
+              <div class="blog-catalog-meta">
+                <span>Đăng bởi <strong style="color:#333;">muatheme</strong></span>
+                <span><i class="fa-regular fa-comment"></i> 0</span>
+              </div>
+              <p class="blog-catalog-excerpt">
+                Retraints allows controlling hundreds of articles, product pages for web shops, or user profiles in social networks, or...
+              </p>
+              <a href="#" class="blog-catalog-readmore">ĐỌC TIẾP</a>
+            </div>
+          </article>
+
+          <!-- Post 4 -->
+          <article class="blog-catalog-card">
+            <div class="blog-catalog-thumb-wrap">
+              <img src="assets/camping-blog-img-4.jpg" alt="Reinterprets the classic bookshelf">
+              <div class="blog-catalog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-catalog-body">
+              <div class="blog-catalog-category">DESIGN TRENDS</div>
+              <h2 class="blog-catalog-title"><a href="#">Reinterprets the classic bookshelf</a></h2>
+              <div class="blog-catalog-meta">
+                <span>Đăng bởi <strong style="color:#333;">muatheme</strong></span>
+                <span><i class="fa-regular fa-comment"></i> 0</span>
+              </div>
+              <p class="blog-catalog-excerpt">
+                Aliquet parturient varius tempor ante neque! Mi in, litora cubilia netus suspendisse potenti varius? Netus...
+              </p>
+              <a href="#" class="blog-catalog-readmore">ĐỌC TIẾP</a>
+            </div>
+          </article>
+
+          <!-- Post 5 -->
+          <article class="blog-catalog-card">
+            <div class="blog-catalog-thumb-wrap">
+              <img src="assets/camping-blog-img-5.jpg" alt="Creative water features and exterior">
+              <div class="blog-catalog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-catalog-body">
+              <div class="blog-catalog-category">INSPIRATION</div>
+              <h2 class="blog-catalog-title"><a href="#">Creative water features and exterior</a></h2>
+              <div class="blog-catalog-meta">
+                <span>Đăng bởi <strong style="color:#333;">muatheme</strong></span>
+                <span><i class="fa-regular fa-comment"></i> 0</span>
+              </div>
+              <p class="blog-catalog-excerpt">
+                Mi Nam scelerisque metus ante teus fusce. Metus maecenas semper volutpat quisque magna nec hac...
+              </p>
+              <a href="#" class="blog-catalog-readmore">ĐỌC TIẾP</a>
+            </div>
+          </article>
+
+          <!-- Post 6 -->
+          <article class="blog-catalog-card">
+            <div class="blog-catalog-thumb-wrap">
+              <img src="assets/camping-blog-img-6.jpg" alt="Minimalist Japanese - inspired furniture">
+              <div class="blog-catalog-date-badge">
+                <span class="day">26</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-catalog-body">
+              <div class="blog-catalog-category">FURNITURE</div>
+              <h2 class="blog-catalog-title"><a href="#">Minimalist Japanese - inspired furniture</a></h2>
+              <div class="blog-catalog-meta">
+                <span>Đăng bởi <strong style="color:#333;">muatheme</strong></span>
+                <span><i class="fa-regular fa-comment"></i> 0</span>
+              </div>
+              <p class="blog-catalog-excerpt">
+                Adipiscing adipiscing scelerisque gravida tempus platea vestibulum vulputate prima adipiscing hac...
+              </p>
+              <a href="#" class="blog-catalog-readmore">ĐỌC TIẾP</a>
+            </div>
+          </article>
+
+          <!-- Post 7 -->
+          <article class="blog-catalog-card">
+            <div class="blog-catalog-thumb-wrap">
+              <img src="assets/camping-blog-img-7.jpg" alt="New home decor from John Doenan">
+              <div class="blog-catalog-date-badge">
+                <span class="day">26</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-catalog-body">
+              <div class="blog-catalog-category">COLLECTION</div>
+              <h2 class="blog-catalog-title"><a href="#">New home decor from John Doenan</a></h2>
+              <div class="blog-catalog-meta">
+                <span>Đăng bởi <strong style="color:#333;">muatheme</strong></span>
+                <span><i class="fa-regular fa-comment"></i> 0</span>
+              </div>
+              <p class="blog-catalog-excerpt">
+                Ullamcorper condimentum ante pretium sodales at nulla cubilia vestibulum, nibh pretium consequat...
+              </p>
+              <a href="#" class="blog-catalog-readmore">ĐỌC TIẾP</a>
+            </div>
+          </article>
+
+          <!-- Post 8 -->
+          <article class="blog-catalog-card">
+            <div class="blog-catalog-thumb-wrap">
+              <img src="assets/camping-blog-img-8.jpg" alt="The big design: Well lilies pictures">
+              <div class="blog-catalog-date-badge">
+                <span class="day">26</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-catalog-body">
+              <div class="blog-catalog-category">DESIGN TRENDS</div>
+              <h2 class="blog-catalog-title"><a href="#">The big design: Well lilies pictures</a></h2>
+              <div class="blog-catalog-meta">
+                <span>Đăng bởi <strong style="color:#333;">muatheme</strong></span>
+                <span><i class="fa-regular fa-comment"></i> 0</span>
+              </div>
+              <p class="blog-catalog-excerpt">
+                Parturient molestie accumsan duis habitant molestie laoreet lacus mi senectus mus parturient...
+              </p>
+              <a href="#" class="blog-catalog-readmore">ĐỌC TIẾP</a>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         SHOP FOOTER (EXACT MATCHING media_1787972596224.png)
+         ========================================================================== -->
+    <footer class="shop-custom-footer" id="footer" style="background-image: url('assets/camping-testimonials-bg.jpg');">
+      <div class="shop-footer-overlay"></div>
+      <div class="container shop-footer-inner">
+        <!-- Centered Logo -->
+        <div class="shop-footer-logo">
+          <a href="index.html">
+            <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-brand-wrap" style="display:none; color:#ffffff; justify-content:center;">
+              <svg viewBox="0 0 24 24" style="fill:#8e9b6a;"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+              <span>CAMPING</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Policy Links -->
+        <div class="shop-footer-policies">
+          <a href="#">HƯỚNG DẪN MUA HÀNG</a>
+          <a href="#">HƯỚNG DẪN THANH TOÁN</a>
+          <a href="#">CHÍNH SÁCH BẢO HÀNH</a>
+          <a href="#">CHÍNH SÁCH HOÀN TIỀN</a>
+          <a href="#">CHÍNH SÁCH BẢO MẬT</a>
+        </div>
+
+        <!-- Socials -->
+        <div class="shop-footer-socials">
+          <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div> <!-- End site-boxed-wrapper -->
+
+  <!-- ==========================================================================
+       CART DRAWER (SLIDE OUT)
+       ========================================================================== -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>GIỎ HÀNG CỦA BẠN</h3>
+      <button class="close-drawer-btn" onclick="closeCartDrawer()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="cart-free-shipping">
+      <div class="free-shipping-text" id="free-shipping-text">Mua thêm <strong>201,000 đ</strong> để được MIỄN PHÍ VẬN CHUYỂN!</div>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="shipping-progress-fill" style="width: 65%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-items-list" id="cart-items-list">
+      <!-- Injected via JS -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal">
+        <span>Tổng cộng:</span>
+        <span class="cart-subtotal-amount" id="cart-subtotal-val">0 đ</span>
+      </div>
+      <div class="cart-actions">
+        <button class="btn btn-dark" style="width: 100%;" onclick="showToast('Đang chuyển đến trang Thanh toán...')">TIẾN HÀNH THANH TOÁN</button>
+        <button class="btn btn-outline-white" style="width: 100%; border-color:#ccc; color:#333;" onclick="closeCartDrawer()">TIẾP TỤC MUA SẮM</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal search-modal" id="search-modal">
+    <button class="modal-close-btn" onclick="closeSearchModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <h3>TÌM KIẾM SẢN PHẨM</h3>
+    <div class="search-input-wrap">
+      <input type="text" id="search-modal-input" placeholder="Tìm kiếm sản phẩm..." autocomplete="off">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <div class="search-results-list" id="search-results-list">
+      <div style="color:#999;font-size:12.5px;padding:10px 0;">Nhập từ khóa để tìm nhanh sản phẩm...</div>
+    </div>
+  </div>
+
+  <!-- Auth Modal -->
+  <div class="modal auth-modal" id="auth-modal">
+    <button class="modal-close-btn" onclick="closeAuthModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <div class="auth-tabs">
+      <button class="auth-tab-btn active" id="tab-btn-login" onclick="switchAuthTab('login')">ĐĂNG NHẬP</button>
+      <button class="auth-tab-btn" id="tab-btn-register" onclick="switchAuthTab('register')">ĐĂNG KÝ</button>
+    </div>
+    <form id="auth-login-form" onsubmit="event.preventDefault(); showToast('Đăng nhập thành công!'); closeAuthModal();">
+      <div class="auth-form-group">
+        <label>Tên đăng nhập hoặc Email *</label>
+        <input type="text" required placeholder="Nhập email hoặc username...">
+      </div>
+      <div class="auth-form-group">
+        <label>Mật khẩu *</label>
+        <input type="password" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn-dark" style="width: 100%; margin-top: 10px;">ĐĂNG NHẬP</button>
+    </form>
+    <form id="auth-register-form" style="display:none;" onsubmit="event.preventDefault(); showToast('Đăng ký tài khoản thành công!'); closeAuthModal();">
+      <div class="auth-form-group">
+        <label>Địa chỉ Email *</label>
+        <input type="email" required placeholder="name@example.com">
+      </div>
+      <div class="auth-form-group">
+        <label>Mật khẩu *</label>
+        <input type="password" required placeholder="Tạo mật khẩu...">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">ĐĂNG KÝ TÀI KHOẢN</button>
+    </form>
+  </div>
+
+  <!-- Toast Notice -->
+  <div class="toast-notice" id="toast-notice">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-msg">Thông báo</span>
+  </div>
+
+  <div class="overlay-backdrop" id="overlay-backdrop"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

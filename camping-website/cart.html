@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ hàng - Camping Việt Nam</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="shop-body-page">
+
+  <!-- ==========================================================================
+       SITE BOXED WRAPPER (1220PX CENTRAL CANVAS)
+       ========================================================================== -->
+  <div class="site-boxed-wrapper">
+
+    <!-- ==========================================================================
+         TOP BAR (FLOATING OVER BANNER)
+         ========================================================================== -->
+    <div class="shop-top-bar">
+      <div class="container shop-top-bar-inner">
+        <div class="top-bar-socials">
+          <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+        <div class="top-bar-links">
+          <a href="about.html">GIỚI THIỆU</a>
+          <span>|</span>
+          <a href="contact.html">LIÊN HỆ</a>
+          <span>|</span>
+          <a href="contact.html">FAQS</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         FLOATING MAIN HEADER
+         ========================================================================== -->
+    <div class="shop-main-header-wrapper">
+      <div class="container">
+        <header class="shop-main-header">
+          <!-- Site Logo -->
+          <a href="index.html" class="site-logo">
+            <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-brand-wrap" style="display:none;">
+              <svg viewBox="0 0 24 24"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+              <span>CAMPING</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-menu">
+            <div class="nav-item">
+              <a href="index.html" class="nav-link">TRANG CHỦ</a>
+            </div>
+            <div class="nav-item">
+              <a href="shop.html" class="nav-link">SẢN PHẨM</a>
+            </div>
+            <div class="nav-item">
+              <a href="blog.html" class="nav-link">BLOG <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:3px;"></i></a>
+              <div class="dropdown-menu">
+                <a href="blog.html" class="dropdown-item">Cẩm nang cắm trại</a>
+                <a href="blog.html" class="dropdown-item">Địa điểm dã ngoại đẹp</a>
+                <a href="blog.html" class="dropdown-item">Kinh nghiệm leo núi</a>
+                <a href="blog.html" class="dropdown-item">Review đồ dã ngoại</a>
+              </div>
+            </div>
+            <div class="nav-item">
+              <a href="about.html" class="nav-link">GIỚI THIỆU</a>
+            </div>
+            <div class="nav-item">
+              <a href="contact.html" class="nav-link">LIÊN HỆ</a>
+            </div>
+          </nav>
+
+          <!-- Header Actions -->
+          <div class="header-actions">
+            <a href="account.html" class="auth-link">ĐĂNG NHẬP / ĐĂNG KÝ</a>
+            <button class="action-btn" onclick="openSearchModal()" title="Tìm kiếm" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <a href="cart.html" class="action-btn cart-btn" title="Giỏ hàng" aria-label="Giỏ hàng" style="color: var(--primary-color);">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-badge" id="header-cart-badge">2</span>
+            </a>
+            <button class="mobile-toggle" onclick="location.href='cart.html'" aria-label="Menu di động"><i class="fa-solid fa-bars"></i></button>
+          </div>
+        </header>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         HERO CHECKOUT STEPS BANNER (MATCHING EXACTLY media_1787982960548.png)
+         ========================================================================== -->
+    <div class="cart-hero-banner" style="background-image: url('assets/camping-slider-bg-1.jpg');">
+      <div class="cart-hero-overlay"></div>
+      <div class="container cart-hero-inner">
+        <div class="checkout-steps-nav">
+          <span class="step-item active">GIỎ HÀNG</span>
+          <span class="step-arrow">➔</span>
+          <span class="step-item">THANH TOÁN</span>
+          <span class="step-arrow">➔</span>
+          <span class="step-item">HOÀN TẤT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         MAIN CART CONTENT (TABLE & TOTALS SUMMARY)
+         ========================================================================== -->
+    <div class="cart-main-page-wrapper">
+      <div class="container">
+        
+        <div class="cart-layout-grid">
+          
+          <!-- LEFT: CART ITEMS TABLE & COUPON -->
+          <div class="cart-table-column">
+            
+            <div class="cart-items-table-responsive">
+              <table class="cart-table-custom">
+                <thead>
+                  <tr>
+                    <th class="th-product" colspan="2">SẢN PHẨM</th>
+                    <th class="th-price">GIÁ</th>
+                    <th class="th-quantity">SỐ LƯỢNG</th>
+                    <th class="th-subtotal">TẠM TÍNH</th>
+                  </tr>
+                </thead>
+                <tbody id="cart-page-tbody">
+                  <!-- Row 1 -->
+                  <tr data-item-id="1">
+                    <td class="td-remove">
+                      <button class="btn-remove-item" onclick="removeCartPageItem(1)" title="Xóa sản phẩm">✕</button>
+                    </td>
+                    <td class="td-product-info">
+                      <div class="cart-p-thumb-wrap">
+                        <img src="assets/bep-da-ngoai.png" alt="Classic wooden chair / Bếp dã ngoại">
+                      </div>
+                      <span class="cart-p-name">Classic wooden chair</span>
+                    </td>
+                    <td class="td-price">299,000 đ</td>
+                    <td class="td-quantity">
+                      <div class="cart-page-qty-ctrl">
+                        <button onclick="updateCartPageQty(1, -1)">-</button>
+                        <input type="text" id="qty-input-1" value="1" readonly>
+                        <button onclick="updateCartPageQty(1, 1)">+</button>
+                      </div>
+                    </td>
+                    <td class="td-subtotal" id="subtotal-item-1">299,000 đ</td>
+                  </tr>
+
+                  <!-- Row 2 -->
+                  <tr data-item-id="3">
+                    <td class="td-remove">
+                      <button class="btn-remove-item" onclick="removeCartPageItem(3)" title="Xóa sản phẩm">✕</button>
+                    </td>
+                    <td class="td-product-info">
+                      <div class="cart-p-thumb-wrap">
+                        <img src="assets/balo-leo-nui.png" alt="Eames lounge chair / Balo leo núi">
+                      </div>
+                      <span class="cart-p-name">Eames lounge chair</span>
+                    </td>
+                    <td class="td-price">399,000 đ</td>
+                    <td class="td-quantity">
+                      <div class="cart-page-qty-ctrl">
+                        <button onclick="updateCartPageQty(3, -1)">-</button>
+                        <input type="text" id="qty-input-3" value="1" readonly>
+                        <button onclick="updateCartPageQty(3, 1)">+</button>
+                      </div>
+                    </td>
+                    <td class="td-subtotal" id="subtotal-item-3">399,000 đ</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Coupon Area -->
+            <div class="cart-coupon-action-row">
+              <div class="coupon-input-group">
+                <input type="text" id="cart-coupon-code" placeholder="Nhập mã giảm giá">
+                <button type="button" class="btn-apply-coupon" onclick="applyCartPageCoupon()">ÁP DỤNG</button>
+              </div>
+              <button type="button" class="btn-clear-cart" onclick="location.href='shop.html'">TIẾP TỤC MUA SẮM</button>
+            </div>
+
+          </div>
+
+          <!-- RIGHT: CART TOTALS BOX -->
+          <div class="cart-totals-column">
+            <div class="cart-totals-card">
+              <h3 class="cart-totals-title">TỔNG CỘNG GIỎ HÀNG</h3>
+              
+              <div class="cart-totals-row">
+                <span class="label">Tạm tính</span>
+                <span class="value" id="cart-page-subtotal">698,000 đ</span>
+              </div>
+
+              <div class="cart-totals-row total-highlight">
+                <span class="label">Tổng</span>
+                <span class="value" id="cart-page-grand-total">698,000 đ</span>
+              </div>
+
+              <button type="button" class="btn-proceed-checkout" onclick="location.href='checkout.html'">
+                TIẾN HÀNH THANH TOÁN
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         SHOP FOOTER (EXACT MATCHING media_1787982960548.png)
+         ========================================================================== -->
+    <footer class="shop-custom-footer" id="footer" style="background-image: url('assets/camping-testimonials-bg.jpg');">
+      <div class="shop-footer-overlay"></div>
+      <div class="container shop-footer-inner">
+        <!-- Centered Logo -->
+        <div class="shop-footer-logo">
+          <a href="index.html">
+            <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-brand-wrap" style="display:none; color:#ffffff; justify-content:center;">
+              <svg viewBox="0 0 24 24" style="fill:#8e9b6a;"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+              <span>CAMPING</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Policy Links -->
+        <div class="shop-footer-policies">
+          <a href="#">HƯỚNG DẪN MUA HÀNG</a>
+          <a href="#">HƯỚNG DẪN THANH TOÁN</a>
+          <a href="#">CHÍNH SÁCH BẢO HÀNH</a>
+          <a href="#">CHÍNH SÁCH HOÀN TIỀN</a>
+          <a href="#">CHÍNH SÁCH BẢO MẬT</a>
+        </div>
+
+        <!-- Socials -->
+        <div class="shop-footer-socials">
+          <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div> <!-- End site-boxed-wrapper -->
+
+  <!-- Search Modal -->
+  <div class="modal search-modal" id="search-modal">
+    <button class="modal-close-btn" onclick="closeSearchModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <h3>TÌM KIẾM SẢN PHẨM</h3>
+    <div class="search-input-wrap">
+      <input type="text" id="search-modal-input" placeholder="Tìm kiếm sản phẩm..." autocomplete="off">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <div class="search-results-list" id="search-results-list"></div>
+  </div>
+
+  <div class="toast-notice" id="toast-notice">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-msg">Thông báo</span>
+  </div>
+
+  <div class="overlay-backdrop" id="overlay-backdrop"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

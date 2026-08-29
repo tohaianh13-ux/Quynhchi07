@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - Camping Việt Nam</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="shop-body-page">
+
+  <!-- ==========================================================================
+       SITE BOXED WRAPPER (1220PX CENTRAL CANVAS)
+       ========================================================================== -->
+  <div class="site-boxed-wrapper">
+
+    <!-- ==========================================================================
+         TOP BAR (FLOATING OVER BANNER)
+         ========================================================================== -->
+    <div class="shop-top-bar">
+      <div class="container shop-top-bar-inner">
+        <div class="top-bar-socials">
+          <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+        <div class="top-bar-links">
+          <a href="about.html">GIỚI THIỆU</a>
+          <span>|</span>
+          <a href="contact.html">LIÊN HỆ</a>
+          <span>|</span>
+          <a href="contact.html">FAQS</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         FLOATING MAIN HEADER
+         ========================================================================== -->
+    <div class="shop-main-header-wrapper">
+      <div class="container">
+        <header class="shop-main-header">
+          <!-- Site Logo -->
+          <a href="index.html" class="site-logo">
+            <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-brand-wrap" style="display:none;">
+              <svg viewBox="0 0 24 24"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+              <span>CAMPING</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-menu">
+            <div class="nav-item">
+              <a href="index.html" class="nav-link">TRANG CHỦ</a>
+            </div>
+            <div class="nav-item active">
+              <a href="shop.html" class="nav-link">SẢN PHẨM</a>
+            </div>
+            <div class="nav-item">
+              <a href="blog.html" class="nav-link">BLOG <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:3px;"></i></a>
+              <div class="dropdown-menu">
+                <a href="blog.html" class="dropdown-item">Cẩm nang cắm trại</a>
+                <a href="blog.html" class="dropdown-item">Địa điểm dã ngoại đẹp</a>
+                <a href="blog.html" class="dropdown-item">Kinh nghiệm leo núi</a>
+                <a href="blog.html" class="dropdown-item">Review đồ dã ngoại</a>
+              </div>
+            </div>
+            <div class="nav-item">
+              <a href="about.html" class="nav-link">GIỚI THIỆU</a>
+            </div>
+            <div class="nav-item">
+              <a href="contact.html" class="nav-link">LIÊN HỆ</a>
+            </div>
+          </nav>
+
+          <!-- Header Actions -->
+          <div class="header-actions">
+            <a href="account.html" class="auth-link" >ĐĂNG NHẬP / ĐĂNG KÝ</a>
+            <button class="action-btn" onclick="openSearchModal()" title="Tìm kiếm" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <a href="cart.html" class="action-btn cart-btn" title="Giỏ hàng" aria-label="Giỏ hàng">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-badge">1</span>
+            </button>
+            <button class="mobile-toggle" onclick="openCartDrawer()" aria-label="Menu di động"><i class="fa-solid fa-bars"></i></button>
+          </div>
+        </header>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         SHOP HERO BANNER (MATCHING EXACTLY media_1787971612336.png)
+         ========================================================================== -->
+    <div class="shop-hero-banner-new" style="background-image: url('assets/camping-slider-bg-1.jpg');">
+      <div class="shop-hero-overlay"></div>
+      <div class="container shop-hero-inner">
+        <h1 class="shop-hero-title">Shop</h1>
+        
+        <!-- Category Navigation Strip (Horizontal row of 6 items, icon beside text) -->
+        <div class="shop-cat-nav-strip">
+          
+          <!-- 1. ĐÈN -->
+          <div class="shop-cat-pill" data-cat="den" onclick="filterShopByCategory('den')">
+            <div class="shop-cat-icon"><img src="assets/camping-cat-1.png" alt="Đèn"></div>
+            <div class="shop-cat-details">
+              <span class="shop-cat-name">ĐÈN</span>
+              <span class="shop-cat-count">2 Sản Phẩm</span>
+            </div>
+          </div>
+
+          <!-- 2. ĐỒNG HỒ -->
+          <div class="shop-cat-pill" data-cat="dong-ho" onclick="filterShopByCategory('dong-ho')">
+            <div class="shop-cat-icon"><img src="assets/camping-cat-2.png" alt="Đồng hồ"></div>
+            <div class="shop-cat-details">
+              <span class="shop-cat-name">ĐỒNG HỒ</span>
+              <span class="shop-cat-count">2 Sản Phẩm</span>
+            </div>
+          </div>
+
+          <!-- 3. DỤNG CỤ -->
+          <div class="shop-cat-pill" data-cat="dung-cu" onclick="filterShopByCategory('dung-cu')">
+            <div class="shop-cat-icon"><img src="assets/camping-cat-3.png" alt="Dụng cụ"></div>
+            <div class="shop-cat-details">
+              <span class="shop-cat-name">DỤNG CỤ</span>
+              <span class="shop-cat-count">1 Sản Phẩm</span>
+            </div>
+          </div>
+
+          <!-- 4. NẤU NƯỚNG -->
+          <div class="shop-cat-pill" data-cat="nau-nuong" onclick="filterShopByCategory('nau-nuong')">
+            <div class="shop-cat-icon"><img src="assets/camping-cat-4.png" alt="Nấu nướng"></div>
+            <div class="shop-cat-details">
+              <span class="shop-cat-name">NẤU NƯỚNG</span>
+              <span class="shop-cat-count">1 Sản Phẩm</span>
+            </div>
+          </div>
+
+          <!-- 5. PHỤ KIỆN -->
+          <div class="shop-cat-pill" data-cat="phu-kien" onclick="filterShopByCategory('phu-kien')">
+            <div class="shop-cat-icon"><img src="assets/camping-cat-5.png" alt="Phụ kiện"></div>
+            <div class="shop-cat-details">
+              <span class="shop-cat-name">PHỤ KIỆN</span>
+              <span class="shop-cat-count">3 Sản Phẩm</span>
+            </div>
+          </div>
+
+          <!-- 6. TRẠI -->
+          <div class="shop-cat-pill" data-cat="trai" onclick="filterShopByCategory('trai')">
+            <div class="shop-cat-icon"><img src="assets/camping-cat-6.png" alt="Trại"></div>
+            <div class="shop-cat-details">
+              <span class="shop-cat-name">TRẠI</span>
+              <span class="shop-cat-count">5 Sản Phẩm</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         SHOP 2-COLUMN MAIN LAYOUT
+         ========================================================================== -->
+    <div class="shop-main-wrapper">
+      <div class="container">
+        <div class="shop-layout-container">
+          
+          <!-- LEFT SIDEBAR: FILTERS -->
+          <aside class="shop-sidebar">
+            
+            <!-- Filter 1: Price -->
+            <div class="shop-filter-widget">
+              <h3 class="widget-title">FILTER BY PRICE</h3>
+              <div class="price-slider-wrap">
+                <input type="range" min="60000" max="7000000" value="7000000" class="price-range-slider" id="price-slider" oninput="handlePriceSlider(this.value)">
+                <div class="price-slider-values">
+                  <span class="price-label">Giá: <strong id="price-min-val">60 ₫</strong> — <strong id="price-max-val">6,999,000 ₫</strong></span>
+                  <button class="btn-filter-action" onclick="applyFilters()">LỌC</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Filter 2: Color -->
+            <div class="shop-filter-widget">
+              <h3 class="widget-title">FILTER BY COLOR</h3>
+              <div class="color-swatches-list">
+                <label class="color-swatch-item" onclick="filterByColor('beige')">
+                  <span class="color-circle" style="background:#e8dfd1; border: 1px solid #d4c9b9;"></span>
+                  <span class="color-name">Beige</span>
+                  <span class="filter-count-badge">4</span>
+                </label>
+                <label class="color-swatch-item" onclick="filterByColor('black')">
+                  <span class="color-circle" style="background:#242424;"></span>
+                  <span class="color-name">Black</span>
+                  <span class="filter-count-badge">4</span>
+                </label>
+                <label class="color-swatch-item" onclick="filterByColor('blue')">
+                  <span class="color-circle" style="background:#2196f3;"></span>
+                  <span class="color-name">Blue</span>
+                  <span class="filter-count-badge">3</span>
+                </label>
+                <label class="color-swatch-item" onclick="filterByColor('brown')">
+                  <span class="color-circle" style="background:#795548;"></span>
+                  <span class="color-name">Brown</span>
+                  <span class="filter-count-badge">4</span>
+                </label>
+                <label class="color-swatch-item" onclick="filterByColor('yellow')">
+                  <span class="color-circle" style="background:#ffeb3b;"></span>
+                  <span class="color-name">Yellow</span>
+                  <span class="filter-count-badge">1</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Filter 3: Size -->
+            <div class="shop-filter-widget">
+              <h3 class="widget-title">FILTER BY SIZE</h3>
+              <div class="size-filter-list">
+                <label class="size-checkbox-item">
+                  <span class="size-name">L</span>
+                  <span class="filter-count-badge">1</span>
+                </label>
+                <label class="size-checkbox-item">
+                  <span class="size-name">M</span>
+                  <span class="filter-count-badge">2</span>
+                </label>
+                <label class="size-checkbox-item">
+                  <span class="size-name">S</span>
+                  <span class="filter-count-badge">2</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Filter 4: Brand (2 Columns Grid) -->
+            <div class="shop-filter-widget">
+              <h3 class="widget-title">FILTER BY BRAND</h3>
+              <div class="brand-filter-grid-2col">
+                <span class="brand-item-logo" onclick="filterByBrand('ALESSI')"><strong>ALESSI</strong></span>
+                <span class="brand-item-logo" onclick="filterByBrand('eva solo')"><strong>eva solo</strong></span>
+                <span class="brand-item-logo" onclick="filterByBrand('HAY')"><strong>HAY</strong></span>
+                <span class="brand-item-logo" onclick="filterByBrand('Joseph Joseph')"><strong>Joseph Joseph</strong></span>
+                <span class="brand-item-logo" onclick="filterByBrand('Kähler')"><strong>Kähler</strong></span>
+                <span class="brand-item-logo" onclick="filterByBrand('Louis Poulsen')"><strong>Louis Poulsen</strong></span>
+                <span class="brand-item-logo" onclick="filterByBrand('magisso')"><strong>magisso</strong></span>
+                <span class="brand-item-logo" onclick="filterByBrand('Vitra')"><strong>Vitra.</strong></span>
+              </div>
+            </div>
+
+            <!-- Filter 5: Stock Status -->
+            <div class="shop-filter-widget">
+              <h3 class="widget-title">STOCK STATUS</h3>
+              <div class="stock-status-list">
+                <label class="stock-checkbox-item">
+                  <input type="checkbox" id="stock-sale" onchange="applyFilters()">
+                  <span class="custom-checkbox"></span>
+                  <span>On sale</span>
+                </label>
+                <label class="stock-checkbox-item">
+                  <input type="checkbox" id="stock-instock" checked onchange="applyFilters()">
+                  <span class="custom-checkbox"></span>
+                  <span>Còn hàng</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Filter 6: Top Rated Products -->
+            <div class="shop-filter-widget">
+              <h3 class="widget-title">TOP RATED PRODUCTS</h3>
+              <div class="top-rated-products-list">
+                <div class="top-rated-item" onclick="openQuickView(2)">
+                  <img src="assets/coc-giu-nhiet-da-ngoai.png" alt="Decoration wooden present">
+                  <div class="top-rated-info">
+                    <div class="top-rated-title">Decoration wooden present</div>
+                    <div class="top-rated-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="top-rated-price">450,000 đ</div>
+                  </div>
+                </div>
+                <div class="top-rated-item" onclick="openQuickView(11)">
+                  <img src="assets/camping-product-11.jpg" alt="Wine bottle lantern">
+                  <div class="top-rated-info">
+                    <div class="top-rated-title">Wine bottle lantern</div>
+                    <div class="top-rated-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="top-rated-price">399,000 đ</div>
+                  </div>
+                </div>
+                <div class="top-rated-item" onclick="openQuickView(6)">
+                  <img src="assets/leu-cam-trai-2-nguoi.png" alt="iPhone dock">
+                  <div class="top-rated-info">
+                    <div class="top-rated-title">iPhone dock</div>
+                    <div class="top-rated-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="top-rated-price"><span style="text-decoration:line-through;color:#999;font-size:11px;">399,000 đ</span> 349,000 đ</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </aside>
+
+          <!-- RIGHT CONTENT: PRODUCTS GRID -->
+          <main class="shop-content-area">
+            
+            <!-- Shop Toolbar -->
+            <div class="shop-toolbar">
+              <div class="shop-breadcrumb">
+                <a href="index.html">Trang chủ</a> <span>/</span> <strong>Shop</strong>
+              </div>
+
+              <div class="shop-toolbar-controls">
+                <div class="shop-show-counts">
+                  <span>Show:</span>
+                  <button class="btn-show-count" onclick="setShopPageSize(9)">9</button>
+                  <span>/</span>
+                  <button class="btn-show-count active" onclick="setShopPageSize(12)">12</button>
+                  <span>/</span>
+                  <button class="btn-show-count" onclick="setShopPageSize(18)">18</button>
+                  <span>/</span>
+                  <button class="btn-show-count" onclick="setShopPageSize(24)">24</button>
+                </div>
+
+                <div class="shop-view-toggles">
+                  <button class="btn-view-toggle" id="toggle-grid-2" onclick="setShopColumns(2)" title="2 Cột"><i class="fa-solid fa-grip-vertical"></i></button>
+                  <button class="btn-view-toggle active" id="toggle-grid-3" onclick="setShopColumns(3)" title="3 Cột"><i class="fa-solid fa-table-cells"></i></button>
+                  <button class="btn-view-toggle" id="toggle-grid-4" onclick="setShopColumns(4)" title="4 Cột"><i class="fa-solid fa-table-cells-large"></i></button>
+                </div>
+
+                <div class="shop-sort-select-wrap">
+                  <select id="shop-sort-select" onchange="handleShopSort(this.value)">
+                    <option value="default">Sắp xếp mặc định</option>
+                    <option value="price-low">Giá: Thấp đến Cao</option>
+                    <option value="price-high">Giá: Cao đến Thấp</option>
+                    <option value="rating">Đánh giá cao nhất</option>
+                    <option value="newest">Mới nhất</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dynamic Products Grid (3 Columns Woodmart Style Matching Reference) -->
+            <div class="products-grid-woodmart shop-grid-3col" id="shop-products-grid">
+              <!-- Injected via JS (12 products exactly matching media_1787971612336.png) -->
+            </div>
+
+          </main>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         SHOP FOOTER (EXACT MATCHING media_1787971612336.png)
+         ========================================================================== -->
+    <footer class="shop-custom-footer" id="footer" style="background-image: url('assets/camping-testimonials-bg.jpg');">
+      <div class="shop-footer-overlay"></div>
+      <div class="container shop-footer-inner">
+        <!-- Centered Logo -->
+        <div class="shop-footer-logo">
+          <a href="index.html">
+            <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-brand-wrap" style="display:none; color:#ffffff; justify-content:center;">
+              <svg viewBox="0 0 24 24" style="fill:#8e9b6a;"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+              <span>CAMPING</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Policy Links -->
+        <div class="shop-footer-policies">
+          <a href="#">HƯỚNG DẪN MUA HÀNG</a>
+          <a href="#">HƯỚNG DẪN THANH TOÁN</a>
+          <a href="#">CHÍNH SÁCH BẢO HÀNH</a>
+          <a href="#">CHÍNH SÁCH HOÀN TIỀN</a>
+          <a href="#">CHÍNH SÁCH BẢO MẬT</a>
+        </div>
+
+        <!-- Socials -->
+        <div class="shop-footer-socials">
+          <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div> <!-- End site-boxed-wrapper -->
+
+  <!-- ==========================================================================
+       CART DRAWER (SLIDE OUT)
+       ========================================================================== -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>GIỎ HÀNG CỦA BẠN</h3>
+      <button class="close-drawer-btn" onclick="closeCartDrawer()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="cart-free-shipping">
+      <div class="free-shipping-text" id="free-shipping-text">Mua thêm <strong>201,000 đ</strong> để được MIỄN PHÍ VẬN CHUYỂN!</div>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="shipping-progress-fill" style="width: 65%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-items-list" id="cart-items-list">
+      <!-- Injected via JS -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal">
+        <span>Tổng cộng:</span>
+        <span class="cart-subtotal-amount" id="cart-subtotal-val">299,000 đ</span>
+      </div>
+      <div class="cart-actions">
+        <button class="btn btn-dark" style="width: 100%;" onclick="showToast('Đang chuyển đến trang Thanh toán...')">TIẾN HÀNH THANH TOÁN</button>
+        <button class="btn btn-outline-white" style="width: 100%; border-color:#ccc; color:#333;" onclick="closeCartDrawer()">TIẾP TỤC MUA SẮM</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       QUICK VIEW MODAL
+       ========================================================================== -->
+  <div class="modal" id="quickview-modal">
+    <button class="modal-close-btn" onclick="closeQuickView()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <div class="quickview-content">
+      <div class="quickview-gallery">
+        <div class="quickview-main-img-wrap">
+          <img src="assets/bep-da-ngoai.png" alt="Product" id="qv-img">
+        </div>
+      </div>
+      <div class="quickview-details">
+        <div class="qv-category" id="qv-category">Trại</div>
+        <h2 class="qv-title" id="qv-title">Classic wooden chair</h2>
+        <div class="qv-rating" id="qv-rating">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <div class="qv-price" id="qv-price">299,000 đ</div>
+        <p class="qv-desc" id="qv-desc">Thiết kế dã ngoại cao cấp bền bỉ, phong cách dã ngoại ngoài trời chuyên nghiệp.</p>
+        
+        <div class="qv-actions">
+          <div class="qv-qty">
+            <button onclick="qvChangeQty(-1)">-</button>
+            <input type="text" id="qv-qty-input" value="1" readonly>
+            <button onclick="qvChangeQty(1)">+</button>
+          </div>
+          <button class="btn btn-primary" onclick="qvAddToCart()"><i class="fa-solid fa-basket-shopping"></i> THÊM VÀO GIỎ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SEARCH MODAL
+       ========================================================================== -->
+  <div class="modal search-modal" id="search-modal">
+    <button class="modal-close-btn" onclick="closeSearchModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <h3>TÌM KIẾM SẢN PHẨM</h3>
+    <div class="search-input-wrap">
+      <input type="text" id="search-modal-input" placeholder="Tìm kiếm sản phẩm..." autocomplete="off">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <div class="search-results-list" id="search-results-list">
+      <div style="color:#999;font-size:12.5px;padding:10px 0;">Nhập từ khóa để tìm nhanh sản phẩm...</div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       AUTH LOGIN / REGISTER MODAL
+       ========================================================================== -->
+  <div class="modal auth-modal" id="auth-modal">
+    <button class="modal-close-btn" onclick="closeAuthModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <div class="auth-tabs">
+      <button class="auth-tab-btn active" id="tab-btn-login" onclick="switchAuthTab('login')">ĐĂNG NHẬP</button>
+      <button class="auth-tab-btn" id="tab-btn-register" onclick="switchAuthTab('register')">ĐĂNG KÝ</button>
+    </div>
+    
+    <!-- Login Form -->
+    <form id="auth-login-form" onsubmit="event.preventDefault(); showToast('Đăng nhập thành công!'); closeAuthModal();">
+      <div class="auth-form-group">
+        <label>Tên đăng nhập hoặc Email *</label>
+        <input type="text" required placeholder="Nhập email hoặc username...">
+      </div>
+      <div class="auth-form-group">
+        <label>Mật khẩu *</label>
+        <input type="password" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn-dark" style="width: 100%; margin-top: 10px;">ĐĂNG NHẬP</button>
+    </form>
+
+    <!-- Register Form -->
+    <form id="auth-register-form" style="display:none;" onsubmit="event.preventDefault(); showToast('Đăng ký tài khoản thành công!'); closeAuthModal();">
+      <div class="auth-form-group">
+        <label>Địa chỉ Email *</label>
+        <input type="email" required placeholder="name@example.com">
+      </div>
+      <div class="auth-form-group">
+        <label>Mật khẩu *</label>
+        <input type="password" required placeholder="Tạo mật khẩu...">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">ĐĂNG KÝ TÀI KHOẢN</button>
+    </form>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toast-notice">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-msg">Thông báo</span>
+  </div>
+
+  <!-- Overlay Backdrop -->
+  <div class="overlay-backdrop" id="overlay-backdrop"></div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

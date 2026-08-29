@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camping - Đồ Cắm Trại Dã Ngoại & Trekking Leo Núi</title>
+  <meta name="description" content="Camping Việt Nam - Hệ thống cửa hàng đồ cắm trại dã ngoại và Trekking leo núi chuyên nghiệp. Cung cấp lều trại, balo, phụ kiện cắm trại cao cấp.">
+  <link rel="icon" href="assets/camping-category-icon.svg" type="image/svg+xml">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+<body class="shop-body-page">
+
+  <!-- ==========================================================================
+       SITE BOXED WRAPPER (1220PX CENTRAL CANVAS)
+       ========================================================================== -->
+  <div class="site-boxed-wrapper">
+
+    <!-- ==========================================================================
+         TOP BAR
+         ========================================================================== -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-socials">
+        <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+      </div>
+      <div class="top-bar-links">
+        <a href="tel:0373702762"><i class="fa-solid fa-phone" style="font-size:10px;margin-right:4px;"></i> Hotline: 0373702762</a>
+        <span>|</span>
+        <a href="#welcome">Giới thiệu</a>
+        <span>|</span>
+        <a href="#footer">Liên hệ</a>
+        <span>|</span>
+        <a href="contact.html">FAQs</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FLOATING MAIN HEADER
+       ========================================================================== -->
+  <div class="main-header-wrapper">
+    <div class="container">
+      <header class="main-header">
+        <!-- Site Logo -->
+        <a href="#" class="site-logo">
+          <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="logo-brand-wrap" style="display:none;">
+            <svg viewBox="0 0 24 24"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+            <span>CAMPING</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-menu">
+          <div class="nav-item active">
+            <a href="#" class="nav-link">Trang chủ</a>
+          </div>
+          <div class="nav-item">
+            <a href="shop.html" class="nav-link">Sản phẩm <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="shop.html" class="dropdown-item">Phụ kiện cắm trại <i class="fa-solid fa-angle-right" style="font-size:10px;"></i></a>
+              <a href="shop.html?cat=trai" class="dropdown-item">Võng dã ngoại <i class="fa-solid fa-angle-right" style="font-size:10px;"></i></a>
+              <a href="shop.html?cat=trai" class="dropdown-item">Lều - Trại <i class="fa-solid fa-angle-right" style="font-size:10px;"></i></a>
+              <a href="shop.html" class="dropdown-item">Nấu nướng ngoài trời <i class="fa-solid fa-angle-right" style="font-size:10px;"></i></a>
+              <a href="shop.html" class="dropdown-item">Ba lô & Túi chống nước <i class="fa-solid fa-angle-right" style="font-size:10px;"></i></a>
+              <a href="shop.html" class="dropdown-item">Đèn dã ngoại & Quạt pin <i class="fa-solid fa-angle-right" style="font-size:10px;"></i></a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <a href="blog.html" class="nav-link">Blog <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="dropdown-menu">
+              <a href="blog.html" class="dropdown-item">Cẩm nang cắm trại</a>
+              <a href="blog.html" class="dropdown-item">Địa điểm dã ngoại đẹp</a>
+              <a href="blog.html" class="dropdown-item">Kinh nghiệm leo núi</a>
+              <a href="blog.html" class="dropdown-item">Review đồ dã ngoại</a>
+            </div>
+          </div>
+          <div class="nav-item">
+            <a href="about.html" class="nav-link">Giới thiệu</a>
+          </div>
+          <div class="nav-item">
+            <a href="contact.html" class="nav-link">Liên hệ</a>
+          </div>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <a href="account.html" class="auth-link">ĐĂNG NHẬP / ĐĂNG KÝ</a>
+          <button class="action-btn" onclick="openSearchModal()" title="Tìm kiếm" aria-label="Tìm kiếm">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <button class="action-btn" href="cart.html" title="Giỏ hàng" aria-label="Giỏ hàng">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-badge">0</span>
+          </button>
+          <button class="mobile-toggle" onclick="openCartDrawer()" aria-label="Menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       HERO BANNER SLIDER
+       ========================================================================== -->
+  <section class="hero-slider-section">
+    <div class="hero-slider">
+      
+      <!-- Slide 1: Lều Chống gió (1/3) -->
+      <div class="slide active" style="background-image: url('assets/camping-slider-bg-1.jpg');">
+        <div class="slide-overlay"></div>
+        <div class="container">
+          <div class="slide-content-wrapper">
+            <div class="slide-text">
+              <h1 class="slide-title">
+                <span>Lều</span>
+                <span>Chống gió</span>
+              </h1>
+              <p class="slide-desc">
+                Lớn và tiện lợi, đủ lớn cho hai người lớn với túi ngủ, kích thước xứng đáng thứ hai. Túi bên trong giúp giữ cho đồ đạc của bạn được ngăn nắp và gọn gàng.
+              </p>
+              <div class="slide-buttons">
+                <a href="blog.html" class="btn btn-primary">Xem bài viết</a>
+                <a href="shop.html" class="btn btn-outline-white">Xem sản phẩm</a>
+              </div>
+            </div>
+            <div class="slide-showcase">
+              <div class="showcase-card">
+                <span class="showcase-number">1/3</span>
+                <img src="assets/camping-slider-1.png" alt="Lều chống gió cao cấp" class="showcase-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Giày Đi rừng (2/3) -->
+      <div class="slide" style="background-image: url('assets/camping-slider-bg-2.jpg');">
+        <div class="slide-overlay"></div>
+        <div class="container">
+          <div class="slide-content-wrapper">
+            <div class="slide-text">
+              <h1 class="slide-title">
+                <span>Giày</span>
+                <span>Đi rừng</span>
+              </h1>
+              <p class="slide-desc">
+                Một khách hàng không hài lòng vì một lý do nào đó là một vấn đề, một khách hàng không hài lòng mặc dù không thể giải thích rõ lý do thì còn tệ hơn, một mẫu cho kịch bản.
+              </p>
+              <div class="slide-buttons">
+                <a href="#testimonials" class="btn btn-primary">Xem đánh giá</a>
+                <a href="shop.html" class="btn btn-outline-white">Xem sản phẩm</a>
+              </div>
+            </div>
+            <div class="slide-showcase">
+              <div class="showcase-card">
+                <span class="showcase-number">2/3</span>
+                <img src="assets/camping-slider-2.png" alt="Giày đi rừng trekking" class="showcase-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3: Áo khoác chống gió (3/3) -->
+      <div class="slide" style="background-image: url('assets/camping-slider-bg-3.jpg');">
+        <div class="slide-overlay"></div>
+        <div class="container">
+          <div class="slide-content-wrapper">
+            <div class="slide-text">
+              <h1 class="slide-title">
+                <span>Áo khoác</span>
+                <span>chống gió</span>
+              </h1>
+              <p class="slide-desc">
+                Chống gió: mũ trùm đầu có thể tháo rời, có khóa kéo và băng dính, cổ áo đứng, khóa kéo toàn bộ phía trước có băng dính, cổ tay áo co giãn có thể điều chỉnh bằng băng dính, khóa ở dây đeo phía dưới.
+              </p>
+              <div class="slide-buttons">
+                <a href="#testimonials" class="btn btn-primary">Xem đánh giá</a>
+                <a href="shop.html" class="btn btn-outline-white">Xem sản phẩm</a>
+              </div>
+            </div>
+            <div class="slide-showcase">
+              <div class="showcase-card">
+                <span class="showcase-number">3/3</span>
+                <img src="assets/camping-slider-3.png" alt="Áo khoác chống gió dã ngoại" class="showcase-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="slider-arrow prev" aria-label="Slide trước"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slider-arrow next" aria-label="Slide tiếp theo"><i class="fa-solid fa-chevron-right"></i></button>
+
+    <!-- Navigation Dots -->
+    <div class="slider-dots">
+      <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+      <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       WELCOME SECTION (CHÀO MỪNG ĐẾN VỚI CỬA HÀNG CỦA CHÚNG TÔI!)
+       ========================================================================== -->
+  <section class="welcome-section" id="welcome">
+    <div class="container">
+      <div class="welcome-bg-wrapper">
+        <div class="welcome-header">
+          <!-- Mountain Vector Icon -->
+          <img src="assets/camping-category-icon.svg" alt="Mountain Divider Icon" class="welcome-mountain-icon">
+          
+          <!-- Heading -->
+          <h2 class="welcome-title">
+            <span>Chào mừng đến với cửa hàng của chúng tôi!</span>
+          </h2>
+          
+          <!-- Subtitle -->
+          <p class="welcome-subtitle">
+            Hệ thống cửa hàng đồ cắm trại dã ngoại và Trekking leo núi chuyên nghiệp
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 1: PHỤ KIỆN CẮM TRẠI
+       ========================================================================== -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="products-card-wrap">
+        <div class="section-header-clean">
+          <h2 class="section-title-clean">Phụ kiện cắm trại</h2>
+          <p class="section-subtitle-clean">
+            Camping Việt Nam chuyên cung cấp các giải pháp về camping như nấu nướng, lều, nệm, nhà tắm di động, điện, đèn quạt,
+          </p>
+        </div>
+
+        <!-- Filter Tabs with Underline -->
+        <div class="product-tabs-clean">
+          <button class="tab-btn-clean active" data-tab="new">MỚI VỀ</button>
+          <button class="tab-btn-clean" data-tab="bestseller">BÁN CHẠY</button>
+          <button class="tab-btn-clean" data-tab="accessories">PHỤ KIỆN</button>
+        </div>
+
+        <!-- 4-Column Woodmart Border Products Grid -->
+        <div class="products-grid-woodmart" id="main-products-grid">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 2: VÕNG DÃ NGOẠI
+       ========================================================================== -->
+  <section class="products-section" id="vong">
+    <div class="container">
+      <div class="products-card-wrap">
+        <div class="section-header-clean">
+          <h2 class="section-title-clean">Võng dã ngoại</h2>
+          <p class="section-subtitle-clean">
+            Thư giãn êm ái giữa rừng thông với các dòng võng dù siêu nhẹ, chịu tải lớn
+          </p>
+        </div>
+
+        <!-- 4-Column Woodmart Border Products Grid -->
+        <div class="products-grid-woodmart" id="vong-products-grid">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 3: LỀU - TRẠI
+       ========================================================================== -->
+  <section class="products-section" id="leutrai">
+    <div class="container">
+      <div class="products-card-wrap">
+        <div class="section-header-clean">
+          <h2 class="section-title-clean">Lều - Trại</h2>
+          <p class="section-subtitle-clean">
+            Các mẫu lều chống mưa bão, đệm hơi và túi ngủ chuyên dụng cho khí hậu Việt Nam
+          </p>
+        </div>
+
+        <!-- 4-Column Woodmart Border Products Grid -->
+        <div class="products-grid-woodmart" id="leutrai-products-grid">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3-COLUMN INFOBOX SECTION (1220PX CONTAINER)
+       ========================================================================== -->
+  <section class="infobox-section" id="locations">
+    <div class="container">
+      <div class="infobox-card-wrap">
+        <div class="infobox-grid">
+          <!-- 1. Địa điểm dã ngoại -->
+          <div class="infobox-item">
+            <div class="infobox-icon-wrap">
+              <img src="assets/camping-infobox-1.svg" alt="Địa điểm dã ngoại">
+            </div>
+            <h3 class="infobox-title">Địa điểm dã ngoại</h3>
+            <p class="infobox-text">Không có kiểu chữ, không có màu sắc, không có bố cục, không có kiểu dáng, tất cả những thứ đó.</p>
+            <a href="blog.html" class="infobox-link">XEM THÊM</a>
+          </div>
+
+          <!-- 2. Nơi dựng lều -->
+          <div class="infobox-item">
+            <div class="infobox-icon-wrap">
+              <img src="assets/camping-infobox-2.svg" alt="Nơi dựng lều">
+            </div>
+            <h3 class="infobox-title">Nơi dựng lều</h3>
+            <p class="infobox-text">Không có kiểu chữ, không có màu sắc, không có bố cục, không có kiểu dáng, tất cả những thứ đó.</p>
+            <a href="blog.html" class="infobox-link">XEM THÊM</a>
+          </div>
+
+          <!-- 3. Địa điểm đốt lửa trại -->
+          <div class="infobox-item">
+            <div class="infobox-icon-wrap">
+              <img src="assets/camping-infobox-3.svg" alt="Địa điểm đốt lửa trại">
+            </div>
+            <h3 class="infobox-title">Địa điểm đốt lửa trại</h3>
+            <p class="infobox-text">Không có kiểu chữ, không có màu sắc, không có bố cục, không có kiểu dáng, tất cả những thứ đó.</p>
+            <a href="blog.html" class="infobox-link">XEM THÊM</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROMO STORY SECTION (1220PX CONTAINER)
+       ========================================================================== -->
+  <section class="promo-story-section" id="story">
+    <div class="container">
+      <div class="promo-story-card-wrap">
+        <!-- Story Block 1: 01. Chuyến đi khó quên, cảnh đẹp tuyệt vời. -->
+        <div class="story-row story-row-1">
+          <div class="story-text-col story-text-right">
+            <span class="story-number">01.</span>
+            <h2 class="story-title">Chuyến đi khó quên,<br>cảnh đẹp tuyệt vời.</h2>
+            <p class="story-lead">Mặt khác, chúng ta lên án sự phẫn nộ và không ưa những kẻ lừa đảo.</p>
+            <p class="story-desc">
+              Các trang web chuyên nghiệp sử dụng hệ thống mẫu. Khi cần kiểm soát hàng trăm bài viết, trang sản phẩm cho các cửa hàng trực tuyến hoặc hồ sơ người dùng trên mạng xã hội.
+            </p>
+            <div class="story-buttons-wrap">
+              <a href="shop.html" class="btn btn-story-outline">XEM SẢN PHẨM</a>
+              <a href="blog.html" class="btn btn-story-solid">XEM BÀI VIẾT</a>
+            </div>
+          </div>
+          <div class="story-media-col story-media-map">
+            <img src="assets/camping-map-img.png" alt="Bản đồ dã ngoại" class="story-map-img">
+          </div>
+        </div>
+
+        <!-- Story Block 2: 02. Trải nghiệm du lịch miền núi -->
+        <div class="story-row story-row-2">
+          <div class="story-media-col story-media-watercolor">
+            <img src="assets/camping-video-left-img.png" alt="Trải nghiệm du lịch miền núi" class="story-hiker-img">
+          </div>
+          <div class="story-text-col story-text-left">
+            <span class="story-number">02.</span>
+            <h2 class="story-title">Trải nghiệm du lịch<br>miền núi</h2>
+            <p class="story-desc">
+              Công ty chữ cái Letraset của Pháp đã sản xuất một bộ tờ drytrans bao gồm văn bản diễn lorem ipsum với nhiều phông chữ, kích thước và bố cục khác nhau. Bắt đầu nội dung tiếp theo, tệ nhất thì ít nhất cuộc thảo luận cũng hiệu quả.
+            </p>
+            <div class="story-videos-grid">
+              <div class="story-video-card" onclick="openVideoModal('https://www.youtube.com/embed/5qap5aO4i9A?autoplay=1')">
+                <img src="assets/camping-video-1.jpg" alt="Video dã ngoại">
+                <div class="video-play-btn">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+              </div>
+              <div class="story-video-card" onclick="openVideoModal('https://www.youtube.com/embed/jfKfPfyJRdk?autoplay=1')">
+                <img src="assets/camping-video-2.jpg" alt="Video ngắm cảnh núi rừng">
+                <div class="video-play-btn">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       BLOG SECTION (1220PX CONTAINER)
+       ========================================================================== -->
+  <section class="section-padding blog-section" id="blog">
+    <div class="container">
+      <div class="blog-card-wrap">
+        <div class="section-header-clean">
+          <span class="section-subtitle-tag" style="display:block;margin-bottom:8px;font-size:11px;letter-spacing:2px;color:var(--primary-color);font-weight:700;">CHIA SẺ TIN TỨC HAY NHẤT</span>
+          <h2 class="section-title-clean" style="font-size:30px;">Những bài viết hay nhất của chúng tôi</h2>
+          <p class="section-subtitle-clean">Khám phá các bí quyết chuẩn bị đồ cắm trại, chọn địa điểm dựng lều và kỹ năng sinh tồn</p>
+        </div>
+
+        <div class="blog-grid">
+          <!-- Blog Item 1 -->
+          <div class="blog-card">
+            <div class="blog-thumb-wrap">
+              <img src="assets/camping-blog-img-1.jpg" alt="Exploring Atlanta’s modern homes">
+              <div class="blog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-content">
+              <span class="blog-category">Decoration</span>
+              <h3 class="blog-title">Exploring Atlanta’s modern homes</h3>
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-user"></i> muatheme</span>
+                <span><i class="fa-solid fa-share-nodes"></i> Chia sẻ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Item 2 -->
+          <div class="blog-card">
+            <div class="blog-thumb-wrap">
+              <img src="assets/camping-blog-img-2.jpg" alt="Green interior design inspiration">
+              <div class="blog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-content">
+              <span class="blog-category">Inspiration</span>
+              <h3 class="blog-title">Green interior design inspiration</h3>
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-user"></i> muatheme</span>
+                <span><i class="fa-solid fa-share-nodes"></i> Chia sẻ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Item 3 -->
+          <div class="blog-card">
+            <div class="blog-thumb-wrap">
+              <img src="assets/camping-blog-img-3.jpg" alt="Collar brings back coffee brewing ritual">
+              <div class="blog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-content">
+              <span class="blog-category">Furniture</span>
+              <h3 class="blog-title">Collar brings back coffee brewing ritual</h3>
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-user"></i> muatheme</span>
+                <span><i class="fa-solid fa-share-nodes"></i> Chia sẻ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Item 4 -->
+          <div class="blog-card">
+            <div class="blog-thumb-wrap">
+              <img src="assets/camping-blog-img-4.jpg" alt="Reinterprets the classic bookshelf">
+              <div class="blog-date-badge">
+                <span class="day">27</span>
+                <span class="month">Th8</span>
+              </div>
+            </div>
+            <div class="blog-content">
+              <span class="blog-category">Design trends</span>
+              <h3 class="blog-title">Reinterprets the classic bookshelf</h3>
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-user"></i> muatheme</span>
+                <span><i class="fa-solid fa-share-nodes"></i> Chia sẻ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TESTIMONIALS SECTION
+       ========================================================================== -->
+  <section class="section-padding testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header-clean">
+        <span class="section-subtitle-tag" style="display:block;margin-bottom:8px;font-size:11px;letter-spacing:2px;color:var(--primary-color);font-weight:700;">ĐÁNH GIÁ CỦA KHÁCH HÀNG</span>
+        <h2 class="section-title-clean" style="font-size:30px;">Lời chứng thực của chúng tôi</h2>
+        <p class="section-subtitle-clean">Sự hài lòng và trải nghiệm tuyệt vời của khách hàng trên mọi cung đường trekking</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <img src="assets/camping-testimonials-1.jpg" alt="Nicolas East" class="testimonial-avatar">
+          <p class="testimonial-quote">"Bạn bắt đầu bằng một văn bản, bạn phác họa thông tin, bạn loại bỏ những gì không cần thiết, làm cho mọi thứ rõ ràng."</p>
+          <div>
+            <h4 class="testimonial-author">Nicolas East</h4>
+            <span class="testimonial-role">Google inc. - Web Developer</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assets/camping-testimonials-2.jpg" alt="Robin Sears" class="testimonial-avatar">
+          <p class="testimonial-quote">"Đồ dã ngoại rất bền và nhẹ, lều chống nước tuyệt đối khi gặp mưa lớn ở Tà Năng Phan Dũng. Sẽ tiếp tục ủng hộ shop!"</p>
+          <div>
+            <h4 class="testimonial-author">Robin Sears</h4>
+            <span class="testimonial-role">Google inc. - Web Developer</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assets/camping-testimonials-3.jpg" alt="Kirsty Blundell" class="testimonial-avatar">
+          <p class="testimonial-quote">"Bếp gas và ấm nhôm đun nước sôi siêu nhanh, gấp gọn gàng bỏ vừa vặn balo 45L. Rất đáng giá cho mọi chuyến đi."</p>
+          <div>
+            <h4 class="testimonial-author">Kirsty Blundell</h4>
+            <span class="testimonial-role">Google inc. - Web Developer</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="assets/toys-testimonials-2.jpg" alt="Bryson Dotson" class="testimonial-avatar">
+          <p class="testimonial-quote">"It might be a bit annoying but you could tell them that that discussion would be best suited for another working towards the final goal."</p>
+          <div>
+            <h4 class="testimonial-author">Bryson Dotson</h4>
+            <span class="testimonial-role">Google inc. - Web Developer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       BENEFITS STRIP
+       ========================================================================== -->
+  <section class="benefits-section">
+    <div class="container">
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <i class="fa-solid fa-truck-fast benefit-icon"></i>
+          <div>
+            <h4 class="benefit-title">Miễn phí vận chuyển</h4>
+            <p class="benefit-desc">Đơn hàng từ 500,000 ₫</p>
+          </div>
+        </div>
+
+        <div class="benefit-item">
+          <i class="fa-solid fa-headset benefit-icon"></i>
+          <div>
+            <h4 class="benefit-title">Hỗ trợ 24/7</h4>
+            <p class="benefit-desc">Tư vấn viên tận tình chuyên nghiệp</p>
+          </div>
+        </div>
+
+        <div class="benefit-item">
+          <i class="fa-solid fa-rotate-left benefit-icon"></i>
+          <div>
+            <h4 class="benefit-title">Đổi trả trong 30 ngày</h4>
+            <p class="benefit-desc">Nếu sản phẩm lỗi do nhà sản xuất</p>
+          </div>
+        </div>
+
+        <div class="benefit-item">
+          <i class="fa-solid fa-shield-halved benefit-icon"></i>
+          <div>
+            <h4 class="benefit-title">Thanh toán an toàn</h4>
+            <p class="benefit-desc">Bảo mật thông tin tuyệt đối 100%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       NEWSLETTER SUBSCRIBE
+       ========================================================================== -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <h3>Dành cho khách hàng mới</h3>
+          <p>Nhận ngay mã ưu đãi giảm 10% cho đơn hàng đầu tiên của bạn</p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Nhập địa chỉ email của bạn..." class="newsletter-input" required>
+          <button type="submit" class="newsletter-btn">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MAIN FOOTER
+       ========================================================================== -->
+  <footer class="main-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: About -->
+        <div class="footer-about">
+          <h4 class="footer-col-title">Về Camping Việt Nam</h4>
+          <p>Hệ thống chuyên cung cấp thiết bị, đồ cắm trại dã ngoại, leo núi trekking và sinh tồn chất lượng cao từ các thương hiệu hàng đầu thế giới.</p>
+          <ul class="footer-contact-info">
+            <li><i class="fa-solid fa-location-dot" style="color:var(--primary-color);"></i> 281 Trương Định, Tương Mai, Hoàng Mai, Hà Nội</li>
+            <li><i class="fa-solid fa-phone" style="color:var(--primary-color);"></i> Hotline: <a href="tel:0373702762" style="color:inherit;">0373702762</a></li>
+            <li><i class="fa-solid fa-envelope" style="color:var(--primary-color);"></i> Email: <a href="mailto:tohaianh13@gmail.com" style="color:inherit;">tohaianh13@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Categories -->
+        <div>
+          <h4 class="footer-col-title">Danh mục sản phẩm</h4>
+          <div class="footer-links">
+            <a href="#products">Phụ kiện cắm trại</a>
+            <a href="#vong">Võng dù dã ngoại</a>
+            <a href="#leutrai">Lều cắm trại & Tăng bạt</a>
+            <a href="#products">Bếp gas & Nồi dã ngoại</a>
+            <a href="#products">Đèn pin & Đèn treo lều</a>
+            <a href="#products">Balo trekking leo núi</a>
+          </div>
+        </div>
+
+        <!-- Col 3: Policy -->
+        <div>
+          <h4 class="footer-col-title">Chính sách & Hỗ trợ</h4>
+          <div class="footer-links">
+            <a href="#">Hướng dẫn mua hàng</a>
+            <a href="#">Hướng dẫn thanh toán</a>
+            <a href="#">Chính sách bảo hành</a>
+            <a href="#">Chính sách hoàn tiền</a>
+            <a href="#">Chính sách bảo mật</a>
+            <a href="#">Hệ thống cửa hàng</a>
+          </div>
+        </div>
+
+        <!-- Col 4: Social & Hours -->
+        <div>
+          <h4 class="footer-col-title">Kết nối với chúng tôi</h4>
+          <p style="margin-bottom:14px; font-size:12.5px;">Theo dõi Camping để cập nhật các ưu đãi mới nhất và lịch trình các chuyến trekking hàng tuần.</p>
+          <div class="top-bar-socials" style="margin-bottom: 20px;">
+            <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" style="background:#2b3027;width:34px;height:34px;border-radius:50%;" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" style="background:#2b3027;width:34px;height:34px;border-radius:50%;" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" style="background:#2b3027;width:34px;height:34px;border-radius:50%;" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" style="background:#2b3027;width:34px;height:34px;border-radius:50%;" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+          <p style="font-size:12px; color:rgba(255,255,255,0.5);">Giờ làm việc: 08:00 - 21:30 hàng ngày</p>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>© 2026 Camping Việt Nam. Thiết kế bởi Woodmart / Elementor Theme. All rights reserved.</div>
+        <div class="payment-icons">
+          <i class="fa-brands fa-cc-visa" title="Visa"></i>
+          <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+          <i class="fa-brands fa-cc-paypal" title="PayPal"></i>
+          <i class="fa-solid fa-wallet" title="Momo / ZaloPay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  </div> <!-- /.site-boxed-wrapper -->
+
+  <!-- ==========================================================================
+       CART DRAWER (SLIDE OUT)
+       ========================================================================== -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>GIỎ HÀNG CỦA BẠN</h3>
+      <button class="close-drawer-btn" onclick="closeCartDrawer()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div class="cart-free-shipping">
+      <div class="free-shipping-text" id="free-shipping-text">Mua thêm <strong>151,000 ₫</strong> để được MIỄN PHÍ VẬN CHUYỂN!</div>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="shipping-progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- Items List -->
+    <div class="cart-items-list" id="cart-items-list">
+      <!-- Rendered via JS -->
+    </div>
+
+    <!-- Drawer Footer -->
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal">
+        <span>Tổng phụ:</span>
+        <span class="cart-subtotal-amount" id="cart-subtotal-val">0 ₫</span>
+      </div>
+      <div class="cart-actions">
+        <button class="btn btn-primary" onclick="showToast('Đang chuyển tới trang thanh toán...')">Tiến hành thanh toán</button>
+        <button class="btn btn-dark" onclick="closeCartDrawer()">Tiếp tục mua hàng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       QUICK VIEW MODAL
+       ========================================================================== -->
+  <div class="modal" id="quickview-modal">
+    <button class="modal-close-btn" onclick="closeQuickView()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <div class="quickview-content">
+      <div class="quickview-gallery">
+        <div class="quickview-main-img-wrap">
+          <img src="" alt="Product" id="qv-img">
+        </div>
+      </div>
+      <div class="quickview-details">
+        <span class="qv-category" id="qv-category">Trại</span>
+        <h2 class="qv-title" id="qv-title">Tên sản phẩm</h2>
+        <div class="qv-rating" id="qv-rating"></div>
+        <div class="qv-price" id="qv-price">299,000 ₫</div>
+        <p class="qv-desc" id="qv-desc">Mô tả sản phẩm chi tiết...</p>
+        
+        <div class="qv-actions">
+          <div class="qv-qty">
+            <button onclick="qvChangeQty(-1)">-</button>
+            <input type="text" value="1" id="qv-qty-input" readonly>
+            <button onclick="qvChangeQty(1)">+</button>
+          </div>
+          <button class="btn btn-primary" onclick="qvAddToCart()"><i class="fa-solid fa-basket-shopping"></i> Thêm vào giỏ</button>
+        </div>
+
+        <div style="font-size:12px;color:#888;display:flex;flex-direction:column;gap:4px;border-top:1px solid #f0f0f0;padding-top:12px;">
+          <div><strong>Mã SKU:</strong> CAM-2026</div>
+          <div><strong>Tình trạng:</strong> <span style="color:#43a047;font-weight:600;">Còn hàng trong kho</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SEARCH MODAL
+       ========================================================================== -->
+  <div class="modal search-modal" id="search-modal">
+    <button class="modal-close-btn" onclick="closeSearchModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <h3>Tìm Kiếm Sản Phẩm</h3>
+    <div class="search-input-wrap">
+      <input type="text" id="search-modal-input" placeholder="Tìm theo tên sản phẩm, lều, balo, ghế, dao gấp...">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <div class="search-results-list" id="search-results-list">
+      <!-- Search results -->
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       AUTH MODAL (LOGIN / REGISTER)
+       ========================================================================== -->
+  <div class="modal auth-modal" id="auth-modal">
+    <button class="modal-close-btn" onclick="closeAuthModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <div class="auth-tabs">
+      <button class="auth-tab-btn active" id="tab-btn-login" onclick="switchAuthTab('login')">Đăng nhập</button>
+      <button class="auth-tab-btn" id="tab-btn-register" onclick="switchAuthTab('register')">Đăng ký</button>
+    </div>
+
+    <!-- Login Form -->
+    <form id="auth-login-form" onsubmit="event.preventDefault(); showToast('Đăng nhập thành công!'); closeAuthModal();">
+      <div class="auth-form-group">
+        <label>Tên tài khoản hoặc email *</label>
+        <input type="text" required placeholder="name@example.com">
+      </div>
+      <div class="auth-form-group">
+        <label>Mật khẩu *</label>
+        <input type="password" required placeholder="••••••••">
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:12px;">
+        <label style="margin:0;display:flex;align-items:center;gap:6px;cursor:pointer;">
+          <input type="checkbox" checked> Ghi nhớ đăng nhập
+        </label>
+        <a href="#" style="color:var(--primary-color);">Quên mật khẩu?</a>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Đăng nhập</button>
+    </form>
+
+    <!-- Register Form -->
+    <form id="auth-register-form" style="display:none;" onsubmit="event.preventDefault(); showToast('Đăng ký tài khoản thành công!'); closeAuthModal();">
+      <div class="auth-form-group">
+        <label>Họ và tên *</label>
+        <input type="text" required placeholder="Nguyễn Văn A">
+      </div>
+      <div class="auth-form-group">
+        <label>Địa chỉ email *</label>
+        <input type="email" required placeholder="name@example.com">
+      </div>
+      <div class="auth-form-group">
+        <label>Mật khẩu *</label>
+        <input type="password" required placeholder="Tối thiểu 6 ký tự">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%; margin-top:10px;">Tạo tài khoản mới</button>
+    </form>
+  </div>
+
+  <!-- Backdrop Overlay -->
+  <div class="overlay-backdrop" id="overlay-backdrop"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toast-notice">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-msg">Đã thêm sản phẩm vào giỏ hàng thành công!</span>
+  </div>
+
+  <!-- Mobile Bottom Nav -->
+  <div class="mobile-bottom-nav">
+    <div class="mobile-bottom-nav-inner">
+      <a href="#" class="mobile-nav-item active">
+        <i class="fa-solid fa-house"></i>
+        <span>Trang chủ</span>
+      </a>
+      <a href="#products" class="mobile-nav-item">
+        <i class="fa-solid fa-compass"></i>
+        <span>Sản phẩm</span>
+      </a>
+      <div class="mobile-nav-item" onclick="openCartDrawer()" style="cursor:pointer;position:relative;">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span class="cart-badge mobile-cart-badge" style="top:-5px;right:10px;">0</span>
+        <span>Giỏ hàng</span>
+      </div>
+      <div class="mobile-nav-item" onclick="openAuthModal('login')" style="cursor:pointer;">
+        <i class="fa-solid fa-user"></i>
+        <span>Tài khoản</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+
+  <!-- ==========================================================================
+       VIDEO PLAYER MODAL
+       ========================================================================== -->
+  <div class="modal video-modal" id="video-modal">
+    <button class="modal-close-btn" onclick="closeVideoModal()" aria-label="Đóng video"><i class="fa-solid fa-xmark"></i></button>
+    <div class="video-modal-content">
+      <iframe id="video-modal-iframe" src="" title="Camping Video Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </div>
+
+</body>
+</html>

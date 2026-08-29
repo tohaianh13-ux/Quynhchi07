@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanh toán - Camping Việt Nam</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="shop-body-page">
+
+  <!-- ==========================================================================
+       SITE BOXED WRAPPER (1220PX CENTRAL CANVAS)
+       ========================================================================== -->
+  <div class="site-boxed-wrapper">
+
+    <!-- ==========================================================================
+         TOP BAR (FLOATING OVER BANNER)
+         ========================================================================== -->
+    <div class="shop-top-bar">
+      <div class="container shop-top-bar-inner">
+        <div class="top-bar-socials">
+          <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+        <div class="top-bar-links">
+          <a href="about.html">GIỚI THIỆU</a>
+          <span>|</span>
+          <a href="contact.html">LIÊN HỆ</a>
+          <span>|</span>
+          <a href="contact.html">FAQS</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         FLOATING MAIN HEADER
+         ========================================================================== -->
+    <div class="shop-main-header-wrapper">
+      <div class="container">
+        <header class="shop-main-header">
+          <!-- Site Logo -->
+          <a href="index.html" class="site-logo">
+            <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-brand-wrap" style="display:none;">
+              <svg viewBox="0 0 24 24"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+              <span>CAMPING</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-menu">
+            <div class="nav-item">
+              <a href="index.html" class="nav-link">TRANG CHỦ</a>
+            </div>
+            <div class="nav-item">
+              <a href="shop.html" class="nav-link">SẢN PHẨM</a>
+            </div>
+            <div class="nav-item">
+              <a href="blog.html" class="nav-link">BLOG <i class="fa-solid fa-chevron-down" style="font-size:9px; margin-left:3px;"></i></a>
+              <div class="dropdown-menu">
+                <a href="blog.html" class="dropdown-item">Cẩm nang cắm trại</a>
+                <a href="blog.html" class="dropdown-item">Địa điểm dã ngoại đẹp</a>
+                <a href="blog.html" class="dropdown-item">Kinh nghiệm leo núi</a>
+                <a href="blog.html" class="dropdown-item">Review đồ dã ngoại</a>
+              </div>
+            </div>
+            <div class="nav-item">
+              <a href="about.html" class="nav-link">GIỚI THIỆU</a>
+            </div>
+            <div class="nav-item">
+              <a href="contact.html" class="nav-link">LIÊN HỆ</a>
+            </div>
+          </nav>
+
+          <!-- Header Actions -->
+          <div class="header-actions">
+            <a href="account.html" class="auth-link">ĐĂNG NHẬP / ĐĂNG KÝ</a>
+            <button class="action-btn" onclick="openSearchModal()" title="Tìm kiếm" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <a href="cart.html" class="action-btn cart-btn" title="Giỏ hàng" aria-label="Giỏ hàng">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-badge" id="header-cart-badge">2</span>
+            </a>
+            <button class="mobile-toggle" onclick="location.href='cart.html'" aria-label="Menu di động"><i class="fa-solid fa-bars"></i></button>
+          </div>
+        </header>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         HERO CHECKOUT STEPS BANNER (MATCHING EXACTLY media_1787983233218.png)
+         ========================================================================== -->
+    <div class="cart-hero-banner" style="background-image: url('assets/camping-slider-bg-1.jpg');">
+      <div class="cart-hero-overlay"></div>
+      <div class="container cart-hero-inner">
+        <div class="checkout-steps-nav">
+          <a href="cart.html" class="step-item" style="color:rgba(255,255,255,0.7);">GIỎ HÀNG</a>
+          <span class="step-arrow">➔</span>
+          <span class="step-item active">THANH TOÁN</span>
+          <span class="step-arrow">➔</span>
+          <span class="step-item">HOÀN TẤT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         MAIN CHECKOUT CONTENT (FORM & ORDER REVIEW)
+         ========================================================================== -->
+    <div class="checkout-main-page-wrapper">
+      <div class="container">
+        
+        <!-- Coupon Toggle Notice -->
+        <div class="checkout-coupon-notice">
+          <span>Bạn có mã ưu đãi?</span>
+          <a href="javascript:void(0)" onclick="toggleCheckoutCouponBox()">Ấn vào đây để nhập mã</a>
+        </div>
+
+        <div class="checkout-coupon-collapse" id="checkout-coupon-box" style="display:none;">
+          <div class="coupon-box-inner">
+            <input type="text" id="chk-coupon-input" placeholder="Nhập mã ưu đãi của bạn...">
+            <button type="button" class="btn-apply-chk-coupon" onclick="applyCheckoutCoupon()">ÁP DỤNG MÃ</button>
+          </div>
+        </div>
+
+        <form id="checkout-order-form" onsubmit="event.preventDefault(); handlePlaceOrder();">
+          <div class="checkout-layout-grid">
+            
+            <!-- LEFT COLUMN: THÔNG TIN THANH TOÁN -->
+            <div class="checkout-billing-column">
+              <h2 class="checkout-col-title">THÔNG TIN THANH TOÁN</h2>
+              
+              <div class="billing-form-fields">
+                <div class="form-row-2col">
+                  <div class="form-group-item">
+                    <label>Họ *</label>
+                    <input type="text" required placeholder="">
+                  </div>
+                  <div class="form-group-item">
+                    <label>Tên *</label>
+                    <input type="text" required placeholder="">
+                  </div>
+                </div>
+
+                <div class="form-group-item">
+                  <label>Tên công ty (tùy chọn)</label>
+                  <input type="text" placeholder="">
+                </div>
+
+                <div class="form-group-item">
+                  <label>Địa chỉ *</label>
+                  <input type="text" required placeholder="Địa chỉ nhà, số đường, phường/xã, quận/huyện...">
+                </div>
+
+                <div class="form-group-item">
+                  <label>Số điện thoại *</label>
+                  <input type="tel" required placeholder="">
+                </div>
+
+                <div class="form-group-item">
+                  <label>Địa chỉ email *</label>
+                  <input type="email" required placeholder="">
+                </div>
+
+                <div class="checkout-additional-info" style="margin-top: 25px;">
+                  <h3 class="checkout-sub-title">THÔNG TIN BỔ SUNG</h3>
+                  <div class="form-group-item">
+                    <label>Ghi chú đơn hàng (tùy chọn)</label>
+                    <textarea rows="4" placeholder="Ghi chú về đơn hàng, ví dụ: thời gian hay chỉ dẫn địa điểm giao hàng chi tiết hơn."></textarea>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: ĐƠN HÀNG CỦA BẠN -->
+            <div class="checkout-order-column">
+              <div class="order-review-card">
+                <h2 class="checkout-col-title">ĐƠN HÀNG CỦA BẠN</h2>
+                
+                <table class="order-review-table">
+                  <thead>
+                    <tr>
+                      <th class="th-product-name">SẢN PHẨM</th>
+                      <th class="th-product-total">TẠM TÍNH</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Classic wooden chair <strong class="product-qty">× 1</strong></td>
+                      <td class="product-sub">299,000 đ</td>
+                    </tr>
+                    <tr>
+                      <td>Eames lounge chair <strong class="product-qty">× 1</strong></td>
+                      <td class="product-sub">399,000 đ</td>
+                    </tr>
+                    <tr class="tr-calc-subtotal">
+                      <td>Tạm tính</td>
+                      <td class="product-sub" id="chk-subtotal-val">698,000 đ</td>
+                    </tr>
+                    <tr class="tr-calc-total">
+                      <td>Tổng</td>
+                      <td class="product-total-highlight" id="chk-total-val">698,000 đ</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <!-- Payment Methods Section -->
+                <div class="payment-methods-box">
+                  
+                  <!-- Method 1: Chuyển khoản -->
+                  <div class="payment-method-item">
+                    <label class="payment-radio-label">
+                      <input type="radio" name="payment_method" value="bacs" checked onchange="switchPaymentMethod('bacs')">
+                      <span class="radio-custom-dot"></span>
+                      <span class="method-name">Chuyển khoản ngân hàng</span>
+                    </label>
+                    <div class="payment-desc-box" id="desc-bacs">
+                      <p>
+                        Thực hiện thanh toán vào ngay tài khoản ngân hàng của chúng tôi. Vui lòng sử dụng Mã Đơn Hàng của bạn làm tham chiếu thanh toán. Đơn hàng của bạn sẽ không được vận chuyển cho đến khi tiền đã vào tài khoản của chúng tôi.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Method 2: Trả tiền mặt khi nhận hàng -->
+                  <div class="payment-method-item">
+                    <label class="payment-radio-label">
+                      <input type="radio" name="payment_method" value="cod" onchange="switchPaymentMethod('cod')">
+                      <span class="radio-custom-dot"></span>
+                      <span class="method-name">Trả tiền mặt khi nhận hàng</span>
+                    </label>
+                    <div class="payment-desc-box" id="desc-cod" style="display:none;">
+                      <p>
+                        Trả tiền mặt khi giao hàng.
+                      </p>
+                    </div>
+                  </div>
+
+                </div>
+
+                <!-- Policy Text -->
+                <p class="checkout-privacy-text">
+                  Thông tin cá nhân của bạn sẽ được sử dụng để xử lý đơn hàng, tăng trải nghiệm sử dụng website, và cho các mục đích cụ thể khác đã được mô tả trong <a href="#" style="color:var(--primary-color);">chính sách riêng tư</a> của chúng tôi.
+                </p>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-place-order">
+                  ĐẶT HÀNG
+                </button>
+
+              </div>
+            </div>
+
+          </div>
+        </form>
+
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         SHOP FOOTER (EXACT MATCHING media_1787983233218.png)
+         ========================================================================== -->
+    <footer class="shop-custom-footer" id="footer" style="background-image: url('assets/camping-testimonials-bg.jpg');">
+      <div class="shop-footer-overlay"></div>
+      <div class="container shop-footer-inner">
+        <!-- Centered Logo -->
+        <div class="shop-footer-logo">
+          <a href="index.html">
+            <img src="assets/logo-cam-trai-e1764858681396.png" alt="Camping Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-brand-wrap" style="display:none; color:#ffffff; justify-content:center;">
+              <svg viewBox="0 0 24 24" style="fill:#8e9b6a;"><path d="M12 2L1 21h22L12 2zm0 4.2L19.2 19H4.8L12 6.2zM12 11l-3 5h6l-3-5z"/></svg>
+              <span>CAMPING</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Policy Links -->
+        <div class="shop-footer-policies">
+          <a href="#">HƯỚNG DẪN MUA HÀNG</a>
+          <a href="#">HƯỚNG DẪN THANH TOÁN</a>
+          <a href="#">CHÍNH SÁCH BẢO HÀNH</a>
+          <a href="#">CHÍNH SÁCH HOÀN TIỀN</a>
+          <a href="#">CHÍNH SÁCH BẢO MẬT</a>
+        </div>
+
+        <!-- Socials -->
+        <div class="shop-footer-socials">
+          <a href="https://www.facebook.com/to.haii.anhh" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@haha250707" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div> <!-- End site-boxed-wrapper -->
+
+  <!-- Search Modal -->
+  <div class="modal search-modal" id="search-modal">
+    <button class="modal-close-btn" onclick="closeSearchModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <h3>TÌM KIẾM SẢN PHẨM</h3>
+    <div class="search-input-wrap">
+      <input type="text" id="search-modal-input" placeholder="Tìm kiếm sản phẩm..." autocomplete="off">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <div class="search-results-list" id="search-results-list"></div>
+  </div>
+
+  <div class="toast-notice" id="toast-notice">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-msg">Thông báo</span>
+  </div>
+
+  <div class="overlay-backdrop" id="overlay-backdrop"></div>
+
+  <script src="js/main.js"></script>
+
+  <!-- ==========================================================================
+       VIETQR PAYMENT POPUP MODAL (SHOWS WHEN CLICKING 'ĐẶT HÀNG' ON BACS)
+       ========================================================================== -->
+  <div class="modal qr-payment-modal" id="qr-payment-modal">
+    <button class="modal-close-btn" onclick="closeQrModal()" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
+    <div class="qr-modal-header">
+      <div class="qr-modal-badge"><i class="fa-solid fa-qrcode"></i> THANH TOÁN VIETQR</div>
+      <h3 class="qr-modal-title">Quét mã QR để hoàn tất đơn hàng</h3>
+      <p class="qr-modal-sub">Mở ứng dụng ngân hàng hoặc ví điện tử bất kỳ để quét mã thanh toán tự động</p>
+    </div>
+
+    <div class="qr-modal-body">
+      <div class="qr-code-frame">
+        <img src="assets/vietqr-bank-payment.png" alt="VietQR MB Bank - TO HAI ANH" class="qr-modal-image">
+      </div>
+
+      <div class="qr-modal-bank-info">
+        <div class="info-row">
+          <span class="label">Ngân hàng:</span>
+          <span class="val"><strong>MB Bank (Ngân hàng Quân Đội)</strong></span>
+        </div>
+        <div class="info-row">
+          <span class="label">Số tài khoản:</span>
+          <span class="val highlight-stk">
+            <strong id="qr-stk-text">0387139596</strong>
+            <button type="button" class="btn-copy-stk" onclick="copyStkToClipboard('0387139596')" title="Sao chép số tài khoản"><i class="fa-regular fa-copy"></i> Copy</button>
+          </span>
+        </div>
+        <div class="info-row">
+          <span class="label">Chủ tài khoản:</span>
+          <span class="val"><strong>TO HAI ANH</strong></span>
+        </div>
+        <div class="info-row">
+          <span class="label">Số tiền:</span>
+          <span class="val highlight-money"><strong id="qr-modal-total-amount">698,000 đ</strong></span>
+        </div>
+        <div class="info-row">
+          <span class="label">Nội dung CK:</span>
+          <span class="val"><code id="qr-order-code">Thanh toan mua hang #CAM8692</code></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="qr-modal-footer">
+      <button type="button" class="btn-confirm-transfer" onclick="confirmTransferDone()">
+        <i class="fa-solid fa-circle-check"></i> TÔI ĐÃ CHUYỂN KHOẢN THÀNH CÔNG
+      </button>
+      <button type="button" class="btn-cancel-transfer" onclick="closeQrModal()">HỦY / ĐỔI HÌNH THỨC</button>
+    </div>
+  </div>
+
+</body>
+</html>
